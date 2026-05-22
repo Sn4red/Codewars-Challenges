@@ -11,7 +11,7 @@ Input `42145` Output `54421`
 Input `145263` Output `654321`
 Input `123456789` Output `987654321`
 
-Performed: 08-07-2025
+Solved: 2025-08-07
 '''
 
 def descending_order(num):

@@ -16,7 +16,7 @@ that like an item. It must return the display text as shown in the examples:
 
 Note: For 4 or more names, the number in "and 2 others" simply increases.
 
-Performed: 08-06-2025
+Solved: 2025-06-08
 '''
 
 def likes(names):

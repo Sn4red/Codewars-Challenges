@@ -10,11 +10,12 @@ For example, the score of `abad` is `8` (1 + 2 + 1 + 4).
 
 You need to return the highest scoring word as a string.
 
-If two words score the same, return the word that appears earliest in the original string.
+If two words score the same, return the word that appears earliest in the
+original string.
 
 All letters will be lowercase and all inputs will be valid.
 
-Performed: 08-07-2025
+Solved: 2025-07-08
 '''
 
 def high(x):    

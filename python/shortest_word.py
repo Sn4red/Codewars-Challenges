@@ -3,10 +3,10 @@ Challenge: Shortest Word
 
 Simple, given a string of words, return the length of the shortest word(s).
 
-String will never be empty and you do not need to account for different
-data types.
+String will never be empty and you do not need to account for different data
+types.
 
-Performed: 08-07-2025
+Solved: 2025-07-08
 '''
 
 def find_short(s):
